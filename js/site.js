@@ -230,6 +230,29 @@
     apply();
   }
 
+  document.querySelectorAll(".news-scroll").forEach(function (box) {
+    var visible = Number(box.getAttribute("data-visible")) || 5;
+    var items = box.children;
+    if (items.length <= visible) return;
+
+    function fit() {
+      var last = items[visible - 1];
+      box.style.maxHeight = (last.offsetTop + last.offsetHeight) + "px";
+      edge();
+    }
+
+    function edge() {
+      box.classList.toggle("at-end", box.scrollTop + box.clientHeight >= box.scrollHeight - 2);
+    }
+
+    box.classList.add("is-scrollable");
+    box.setAttribute("tabindex", "0");
+    box.addEventListener("scroll", edge, { passive: true });
+    window.addEventListener("resize", fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    fit();
+  });
+
   var list = document.querySelector("[data-papers]");
   if (!list) return;
 

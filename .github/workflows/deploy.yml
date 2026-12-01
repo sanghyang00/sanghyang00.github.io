@@ -27,7 +27,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _public
-          cp -a index.html 404.html favicon.svg robots.txt .nojekyll css js publications more-about-me news cv _public/
+          cp -a index.html 404.html favicon-32.png apple-touch-icon.png robots.txt .nojekyll css js publications more-about-me news events cv _public/
           mkdir -p _public/assets _public/_bibliography
           cp -a assets/img assets/pdf _public/assets/
           cp -a _bibliography/papers.bib _public/_bibliography/

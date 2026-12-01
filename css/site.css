@@ -286,6 +286,24 @@ h2 a:hover { color: var(--accent); }
 .news p,
 .shows div { margin: 0; }
 
+.news-scroll { position: relative; }
+
+.news-scroll.is-scrollable {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);
+}
+
+.news-scroll.is-scrollable.at-end {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.news-scroll:focus-visible { outline: 1px solid var(--faint); outline-offset: 4px; }
+
 .news time,
 .shows time,
 .row-label {
