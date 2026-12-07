@@ -400,8 +400,7 @@ h2 a {
 
 /* ---------- Dated lists ---------- */
 
-.news,
-.shows {
+.news {
   list-style: none;
   margin: 12px 0 0;
   padding: 0;
@@ -410,8 +409,7 @@ h2 a {
 
 .block .news { margin-top: 0; }
 
-.news li,
-.shows li {
+.news li {
   display: grid;
   grid-template-columns: 8.4rem minmax(0, 1fr);
   gap: 20px;
@@ -421,8 +419,7 @@ h2 a {
 
 .block .news li:first-child { border-top: 0; padding-top: 2px; }
 
-.news p,
-.shows div { margin: 0; }
+.news p { margin: 0; }
 
 .news-scroll { position: relative; }
 
@@ -443,7 +440,6 @@ h2 a {
 .news-scroll:focus-visible { outline: 1px solid var(--faint); outline-offset: 4px; }
 
 .news time,
-.shows time,
 .row-label {
   padding-top: 0.22rem;
   color: var(--faint);
@@ -458,38 +454,131 @@ h2 a {
   color: var(--muted);
 }
 
-.earlier {
-  border-top: 1px solid var(--line);
-  padding-top: 12px;
+.gigs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  align-items: start;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.earlier summary {
+.gig {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: border-color 0.25s;
+}
+
+.gig::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  bottom: 16px;
+  left: 0;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--accent);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.gig:hover,
+.gig[open] { border-color: var(--accent); }
+
+.gig[open]::before { opacity: 1; }
+
+.gig summary {
+  display: block;
+  padding: 18px 18px 16px;
   cursor: pointer;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
   list-style: none;
 }
 
-.earlier summary::-webkit-details-marker { display: none; }
+.gig summary::-webkit-details-marker { display: none; }
 
-.earlier summary::before {
-  content: "+";
-  display: inline-block;
-  width: 1.1em;
-  color: var(--accent);
+/* While every card is closed, rows line up evenly. */
+.gigs:not(:has(.gig[open])) { align-items: stretch; }
+
+.gigs:not(:has(.gig[open])) .gig { height: 100%; }
+
+.gigs:not(:has(.gig[open])) .gig summary {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
-.earlier[open] summary::before { content: "–"; }
+.gigs:not(:has(.gig[open])) .gig-artist { margin-top: auto; padding-top: 6px; }
 
-.earlier .when-open { display: none; }
+.gig summary:focus-visible { outline-offset: -2px; border-radius: 12px; }
 
-.earlier[open] .when-closed { display: none; }
+.gig-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 
-.earlier[open] .when-open { display: inline; }
+.gig-head time { color: var(--accent); }
 
-.earlier .shows { margin-top: 4px; }
+.gig-title {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.gig-artist {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.gig-artist::after {
+  content: "+";
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  transition: transform 0.25s;
+}
+
+.gig[open] .gig-artist::after { transform: rotate(45deg); }
+
+.gig-body {
+  margin: 0 18px;
+  padding: 12px 0 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.gig-body p { margin: 0; }
+
+.gig-body .gig-place {
+  margin-bottom: 8px;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.gig-body strong,
+.gig-body em { color: var(--ink); }
 
 /* ---------- Papers ---------- */
 
@@ -1042,6 +1131,7 @@ blockquote {
 .fam-citrus { --fam: #d29a2a; }
 .fam-amber-woody { --fam: #3d3a4a; }
 .fam-fruity-chypre { --fam: #4a7d8c; }
+.fam-leather { --fam: #a0623a; }
 
 html[data-theme="dark"] .fam-amber-woody { --fam: #9a93b4; }
 
@@ -1254,7 +1344,6 @@ html[data-theme="dark"] .fam-amber-woody { --fam: #9a93b4; }
   .page-intro { padding-top: 44px; }
 
   .news li,
-  .shows li,
   .rows li {
     grid-template-columns: 1fr;
     gap: 2px;
