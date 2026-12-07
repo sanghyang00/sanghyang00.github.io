@@ -177,7 +177,8 @@
   function label() {
     if (!toggle) return;
     var dark = theme() === "dark";
-    toggle.textContent = dark ? "Light mode" : "Dark mode";
+    toggle.textContent = dark ? "Light" : "Dark";
+    toggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
     toggle.setAttribute("aria-pressed", dark ? "true" : "false");
   }
 

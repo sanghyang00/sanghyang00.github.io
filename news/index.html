@@ -23,58 +23,66 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <div class="shell">
-    <aside class="rail">
-      <p class="rail-name"><a href="/">Sangmin Lee</a></p>
-      <p class="rail-role">Ph.D. candidate<br>Yonsei University</p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">Sangmin Lee</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/">About</a>
         <a href="/publications/">Publications</a>
+        <a href="/news/" aria-current="page">News</a>
+        <a href="/events/">Events</a>
         <a href="/more-about-me/">More About Me</a>
+        <a href="/cv/">CV</a>
       </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
-      <div class="rail-links">
+      <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
+    </div>
+  </header>
+
+  <main id="content" class="page">
+    <header class="page-intro">
+      <p class="kicker">Updates</p>
+      <h1>News</h1>
+    </header>
+    <ul class="news">
+      <li>
+        <time datetime="2026-11-23">Nov 23, 2026</time>
+        <p>✈️ Moved to <strong>Montreal</strong> on November 23 to begin a six-month research internship with <a href="https://dadelani.github.io/">Prof. David Adelani</a>!</p>
+      </li>
+      <li>
+        <time datetime="2026-07-09">Jul 09, 2026</time>
+        <p>📝 <strong>MoLGE</strong> has been accepted to <strong>COLM 2026</strong>!</p>
+      </li>
+      <li>
+        <time datetime="2026-06-05">Jun 05, 2026</time>
+        <p>📝 <strong>UR-BERT</strong> has been accepted to <strong>Interspeech 2026</strong>!</p>
+      </li>
+      <li>
+        <time datetime="2026-01-18">Jan 18, 2026</time>
+        <p>📝 <strong>UniverSR</strong> has been accepted to <strong>ICASSP 2026</strong>!</p>
+      </li>
+      <li>
+        <time datetime="2025-08-21">Aug 21, 2025</time>
+        <p>📝 <strong>UniCoM</strong> has been accepted to <strong>Findings of EMNLP 2025</strong>!</p>
+      </li>
+      <li>
+        <time datetime="2024-12-10">Dec 10, 2024</time>
+        <p>📝 <strong>LAMA-UT</strong> has been accepted to <strong>AAAI 2025 as an oral presentation</strong>!</p>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
         <a href="mailto:sangmin_lee@dsp.yonsei.ac.kr">Email</a>
         <a href="https://github.com/sanghyang00">GitHub</a>
         <a href="https://scholar.google.com/citations?user=CrOm51AAAAAJ">Google Scholar</a>
         <a href="https://www.linkedin.com/in/sanghyang00">LinkedIn</a>
-        <a href="/assets/pdf/CV_Sangmin.pdf">CV</a>
+        <a href="/assets/pdf/CV_Sangmin.pdf">CV (PDF)</a>
       </div>
-    </aside>
-
-    <main id="content">
-      <header class="page-intro">
-        <p class="kicker">Updates</p>
-        <h1>News</h1>
-      </header>
-      <ul class="news">
-        <li>
-          <time datetime="2026-11-23">Nov 23, 2026</time>
-          <p>✈️ Moved to <strong>Montreal</strong> on November 23 to begin a six-month research internship with <a href="https://dadelani.github.io/">Prof. David Adelani</a>!</p>
-        </li>
-        <li>
-          <time datetime="2026-07-09">Jul 09, 2026</time>
-          <p>📝 <strong>MoLGE</strong> has been accepted to <strong>COLM 2026</strong>!</p>
-        </li>
-        <li>
-          <time datetime="2026-06-05">Jun 05, 2026</time>
-          <p>📝 <strong>UR-BERT</strong> has been accepted to <strong>Interspeech 2026</strong>!</p>
-        </li>
-        <li>
-          <time datetime="2026-01-18">Jan 18, 2026</time>
-          <p>📝 <strong>UniverSR</strong> has been accepted to <strong>ICASSP 2026</strong>!</p>
-        </li>
-        <li>
-          <time datetime="2025-08-21">Aug 21, 2025</time>
-          <p>📝 <strong>UniCoM</strong> has been accepted to <strong>Findings of EMNLP 2025</strong>!</p>
-        </li>
-        <li>
-          <time datetime="2024-12-10">Dec 10, 2024</time>
-          <p>📝 <strong>LAMA-UT</strong> has been accepted to <strong>AAAI 2025 as an oral presentation</strong>!</p>
-        </li>
-      </ul>
-    </main>
-  </div>
+      <p>&copy; 2026 Sangmin Lee</p>
+    </div>
+  </footer>
   <script src="/js/site.js"></script>
 </body>
 </html>

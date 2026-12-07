@@ -23,58 +23,66 @@
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <div class="shell">
-    <aside class="rail">
-      <p class="rail-name"><a href="/">Sangmin Lee</a></p>
-      <p class="rail-role">Ph.D. candidate<br>Yonsei University</p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">Sangmin Lee</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/">About</a>
         <a href="/publications/">Publications</a>
+        <a href="/news/">News</a>
+        <a href="/events/" aria-current="page">Events</a>
         <a href="/more-about-me/">More About Me</a>
+        <a href="/cv/">CV</a>
       </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
-      <div class="rail-links">
+      <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
+    </div>
+  </header>
+
+  <main id="content" class="page">
+    <header class="page-intro">
+      <p class="kicker">Conferences</p>
+      <h1>Events</h1>
+    </header>
+    <ul class="news">
+      <li>
+        <time datetime="2026-10-06">Oct 6–9, 2026</time>
+        <div><strong>COLM 2026</strong> (San Francisco, CA, United States)</div>
+      </li>
+      <li>
+        <time datetime="2026-09-28">Sep 28 – Oct 1, 2026</time>
+        <div><strong>Interspeech 2026</strong> (Sydney, Australia)</div>
+      </li>
+      <li>
+        <time datetime="2026-07-06">Jul 6–11, 2026</time>
+        <div><strong>ICML 2026</strong> (Seoul, South Korea)</div>
+      </li>
+      <li>
+        <time datetime="2025-11-04">Nov 4–9, 2025</time>
+        <div><strong>EMNLP 2025</strong> (Suzhou, China)</div>
+      </li>
+      <li>
+        <time datetime="2025-02-25">Feb 25 – Mar 4, 2025</time>
+        <div><strong>AAAI 2025</strong> (Philadelphia, PA, United States)</div>
+      </li>
+      <li>
+        <time datetime="2024-04-14">Apr 14–19, 2024</time>
+        <div><strong>ICASSP 2024</strong> (Seoul, South Korea)</div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
         <a href="mailto:sangmin_lee@dsp.yonsei.ac.kr">Email</a>
         <a href="https://github.com/sanghyang00">GitHub</a>
         <a href="https://scholar.google.com/citations?user=CrOm51AAAAAJ">Google Scholar</a>
         <a href="https://www.linkedin.com/in/sanghyang00">LinkedIn</a>
-        <a href="/assets/pdf/CV_Sangmin.pdf">CV</a>
+        <a href="/assets/pdf/CV_Sangmin.pdf">CV (PDF)</a>
       </div>
-    </aside>
-
-    <main id="content">
-      <header class="page-intro">
-        <p class="kicker">Conferences</p>
-        <h1>Events</h1>
-      </header>
-      <ul class="news">
-        <li>
-          <time datetime="2026-10-06">Oct 6–9, 2026</time>
-          <div><strong>COLM 2026</strong> (San Francisco, CA, United States)</div>
-        </li>
-        <li>
-          <time datetime="2026-09-28">Sep 28 – Oct 1, 2026</time>
-          <div><strong>Interspeech 2026</strong> (Sydney, Australia)</div>
-        </li>
-        <li>
-          <time datetime="2026-07-06">Jul 6–11, 2026</time>
-          <div><strong>ICML 2026</strong> (Seoul, South Korea)</div>
-        </li>
-        <li>
-          <time datetime="2025-11-04">Nov 4–9, 2025</time>
-          <div><strong>EMNLP 2025</strong> (Suzhou, China)</div>
-        </li>
-        <li>
-          <time datetime="2025-02-25">Feb 25 – Mar 4, 2025</time>
-          <div><strong>AAAI 2025</strong> (Philadelphia, PA, United States)</div>
-        </li>
-        <li>
-          <time datetime="2024-04-14">Apr 14–19, 2024</time>
-          <div><strong>ICASSP 2024</strong> (Seoul, South Korea)</div>
-        </li>
-      </ul>
-    </main>
-  </div>
+      <p>&copy; 2026 Sangmin Lee</p>
+    </div>
+  </footer>
   <script src="/js/site.js"></script>
 </body>
 </html>
